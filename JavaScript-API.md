@@ -119,7 +119,7 @@ The runtime core creates a global object **proto**.
     + `event.oldFocus` the previous DOM object that has focus. 
     + `event.newFocus` the new DOM object that has focus.
 - `navigate`  
-    when scenario is changed.  
+    when the scene is changed.  
     + `event.oldScene` the previous scenario name. 
     + `event.newScene` the new scenario name.
 - `update`  
