@@ -1,5 +1,5 @@
 A **state** is a flag on an object that is either on or off.  
-States affect how an object is rendered. For details, see [rendering](https://github.com/Pessimistress/Monograph/wiki/Rendering)
+States affect how an object is rendered. For details, see [rendering](https://github.com/Pessimistress/Monograph/wiki/Rendering).
 
 ### Managed States
 
@@ -19,7 +19,7 @@ The following states are automatically set by the runtime core:
 
 ### Custom States
 
-An object's active states are the same as the class names it has (with the exception of class `button`).   
+An object's active states are the same as the class names it has (except [reserved class names](#reserved_state_names)).   
 A child object inherits all the active states of its parents.  
 
 Consider the following DOM tree:
@@ -35,3 +35,10 @@ The state *big* is on for the object *text*, off for objects *my-button* and *ba
 When *my-button* gets focus, the state *focus* is on for all three objects.
 
 After manually adding or removing an unmanaged class name using JavaScript, `proto.update()` must be called to re-render the scene.
+
+
+### Reserved State Names
+
+Do not use these names for custom states:
+- `button`
+- `_`
