@@ -19,8 +19,8 @@ The runtime core creates a global object **proto**.
     ```
 
 - `proto.on(event_type, handler)`  
-    adds or removes a listener to an event. For details, see [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch)  
-    + `event_type: string` in the format of *event_name.namespace* The use of namespace is highly recommended to avoid being overwritten by other extensions. See [list of events](#events).
+    adds or removes a listener to an [event](#events).  
+    + `event_type: string` in the format of *event_name.namespace*. The use of namespace is highly recommended to avoid being overwritten by other extensions. For details, see [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch)  
     + `handler: function(event)` handler of the event.  
     For example, the following will execute code after the prototype is fully loaded and rendered: 
 
@@ -30,7 +30,7 @@ The runtime core creates a global object **proto**.
     }
     ```
 
-- `proto.trigger(source, trigger, [event_data])`  
+- `proto.trigger(source, trigger, [event_data])`   
     fires a trigger event.  
     + `source: integer | DOM object` the source object to invoke the specified trigger on. Use [relative elements](#constants) for dynamic reference.
     + `trigger: string` name of the trigger to invoke 
@@ -45,20 +45,20 @@ The runtime core creates a global object **proto**.
     }
     ```
 
-- `proto.move(direction)`
+- `proto.move(direction)`   
     attempt to move focus once in the specified direction.   
     + `direction: string` one of **U**(up), **D**(down), **L**(left), **R**(right), **N**(next) and **P**(previous).
 
-- `proto.focus(target)`
+- `proto.focus(target)`   
     set controller focus to the specified object.  
     + `target: DOM object` if target is a button, focus is set to the button; if target is an iFrame, focus is set to the default button inside its scope.
 
-- `proto.goto(scenario_name, [override_focus])`
+- `proto.goto(scenario_name, [override_focus])`   
     navigate to the specified scenario.  
     + `scenario_name: string` name of the scenario.
     + `override_focus: bool` if skipped, the focus is automatically set to the default focus on the new storyboard. If true, you may need to manage your custom focus with `proto.focus`.
 
-- `proto.update([all], [callback])`
+- `proto.update([all], [callback])`   
     render all objects to match their state. An object's current state is determined by its class names.  
     + `all: bool` if skipped, only update the elements whose states are modified. If true, force redraw everything.  
     + `callback: function` invoked when update is complete.  
@@ -75,7 +75,7 @@ The runtime core creates a global object **proto**.
     });
     ```
 
-- `proto.back()`  
+- `proto.back()`   
     go back in the prototype's navigation stack.  
 
 - `proto.tell(target, action, event_data)`  
@@ -95,7 +95,7 @@ The runtime core creates a global object **proto**.
     ```
 
 
-- `proto.option(key, [value])`
+- `proto.option(key, [value])`   
     set or get rendering options. See [list of options](#options).
     + `key: string` name of the option.
     + `value`: new value of the option
@@ -103,9 +103,9 @@ The runtime core creates a global object **proto**.
 
 # Constants
 - Relative elements: used for referencing dynamic target in place of a DOM object.
-    + `SELF` the current prototype
-    + `PARENT` the parent prototype, if nested
-    + `FOCUS` the current focus. 
+    + `proto.SELF` the current prototype
+    + `proto.PARENT` the parent prototype, if nested
+    + `proto.FOCUS` the current focus. 
 
 
 # Events
