@@ -152,8 +152,8 @@ The value of a keyframe is a dictionary of CSS styles, plus some special propert
 - `_base: string` name of the reusable style to inherit from
 - `_opt: dictionary` (button) options:
     + `default: bool` this button is the default focus
-    + `pivot: string` this button has higher priority competing for focus when navigate in the specified direction. One of **left**, **right**, **up**, **down**, **x**, **y**, **all**.
-- `_act: dictionary` trigger-action pairs.
+    + `pivot: string` this button is a [pivot](https://github.com/Pessimistress/Monograph/wiki/Directional-Navigation#pivot)
+- `_act: dictionary` [trigger](https://github.com/Pessimistress/Monograph/wiki/Triggers)-[action](https://github.com/Pessimistress/Monograph/wiki/Actions) pairs.
 - `_rect: array[left, top, right, bottom]` bounds of this object, measured from its parents. 
 - `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
 
