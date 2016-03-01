@@ -142,7 +142,7 @@ Expected keys:
     + key: object identifier in the format *parent_id object_id*
     + value: dictionary of name-keyframe pairs. See [keyframe](#keyframe).
 
-### Keyframe
+#### Keyframe
 
 Name of a keyframe has the format *artboard_name:state_name1:state_name2*.
 
