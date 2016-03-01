@@ -52,4 +52,4 @@ If a fourth keyframe is added to *my-button*:
 
 When *my-button* is being pressed, both the second and fourth keyframes has one match, but *press* as a state overrides *focus*, so the fourth keyframe is applied. 
 
-You can set the priorities of states with `proto.option("states")`. For more details, see [options](https://github.com/Pessimistress/Monograph/wiki/JavaScript-API#options).
+You can view or change the priorities of states with `proto.option("states")`. For more details, see [options](https://github.com/Pessimistress/Monograph/wiki/JavaScript-API#options).
