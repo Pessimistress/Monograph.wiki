@@ -144,7 +144,8 @@ Expected keys:
 
 #### Keyframe
 
-A keyframe is a collection of CSS properties that applies to a specific [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards) and set of [states](https://github.com/Pessimistress/Monograph/wiki/States).  
+A keyframe is the look of an object that applies to a specific [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards) and set of [states](https://github.com/Pessimistress/Monograph/wiki/States).
+
 The name of a keyframe is a string in the format *artboard_name:state_name1:state_name2*.
 
 The value of a keyframe is a dictionary of CSS styles, plus some special properties:  
