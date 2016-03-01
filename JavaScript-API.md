@@ -20,7 +20,7 @@ The runtime core creates a global object **proto**.
 
 - `proto.on(event_type, handler)`  
     adds or removes a listener to an event. For details, see [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch)  
-    + `event_type: string` in the format of *<event_name>.<namespace>* The use of namespace is highly recommended to avoid being overwritten by other extensions. See [list of events](#events).
+    + `event_type: string` in the format of *event_name.namespace* The use of namespace is highly recommended to avoid being overwritten by other extensions. See [list of events](#events).
     + `handler: function(event)` handler of the event.  
     For example, the following will execute code after the prototype is fully loaded and rendered: 
 
