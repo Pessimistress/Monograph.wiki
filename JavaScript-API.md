@@ -108,18 +108,18 @@ The runtime core creates a global object **proto**.
 
 ### Events
 - `fallback`   
-    when a trigger does not get handled by definition in the Illustrator file.  
+    when a trigger does not get handled by the user.  
     + `event.trigger` name of the trigger.
     + `event.data` details from the trigger event.
 - `ready`  
-    when the prototype is fully loaded.  
+    when the prototype is fully loaded and rendered.  
     + `event.isMaster` whether the prototype is the top-level (opposed to being nested in others). 
 - `focuschange`  
-    when focus is changed.  
+    when focus is changed. This event is fired before re-render.  
     + `event.oldFocus` the previous DOM object that has focus. 
     + `event.newFocus` the new DOM object that has focus.
 - `navigate`  
-    when the scene is changed.  
+    when the scene is changed. This event is fired before re-render.   
     + `event.oldScene` the previous scene name. 
     + `event.newScene` the new scene name.
 - `update`  
