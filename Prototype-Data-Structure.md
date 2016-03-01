@@ -1,6 +1,6 @@
 Monograph is *not* intended to be used with hand-written web pages. A generated prototype is expected to have similar structures as the samples in this page.
 
-## HTML
+### HTML
 
 ```
 <html>
@@ -47,7 +47,7 @@ The following DOM attributes are expected:
     + `button` this object can get focus and receive input events.
 
 
-## JSON
+### JSON
 
 ```
 {
@@ -142,7 +142,7 @@ Expected keys:
     + key: object identifier in the format *parent_id object_id*
     + value: dictionary of name-keyframe pairs. See [keyframe](#keyframe).
 
-#### Keyframe
+##### Keyframe
 
 A keyframe is the look of an object that applies to a specific [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards) and set of [states](https://github.com/Pessimistress/Monograph/wiki/States).
 
