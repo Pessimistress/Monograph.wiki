@@ -154,6 +154,6 @@ The value of a keyframe is a dictionary of CSS styles, plus some special propert
     + `default: bool` this button is the default focus
     + `pivot: string` this button is a [pivot](https://github.com/Pessimistress/Monograph/wiki/Directional-Navigation#pivot)
 - `_act: dictionary` [trigger](https://github.com/Pessimistress/Monograph/wiki/Triggers)-[action](https://github.com/Pessimistress/Monograph/wiki/Actions) pairs.
-- `_rect: array[left, top, right, bottom]` bounds of this object, measured from its parents. 
+- `_rect: array[left, top, right, bottom]` bounds of this object, measured from the top left corner of its parent. 
 - `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
 
