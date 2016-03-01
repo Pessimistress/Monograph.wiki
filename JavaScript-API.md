@@ -3,7 +3,7 @@ The runtime core creates a global object **proto**.
 ### Methods
 
 - `proto.define(action_names, callback)`  
-    define a new action. 
+    define a new [action](Actions). 
     + `action_names: string | array[strings]`. It will override any action that are previously defined with the same name(s).
     + `callback: function(event)`. **this** points to the source DOM object. Arguments for the action are passed as `event.args`.  
     For example, the following will handle user-defined action `play VideoPlayer`:
@@ -31,7 +31,7 @@ The runtime core creates a global object **proto**.
     ```
 
 - `proto.trigger(source, trigger, [event_data])`   
-    fires a trigger event.  
+    fires a [trigger](Triggers).  
     + `source: integer | DOM object` the source object to invoke the specified trigger on. Use [relative elements](#constants) for dynamic reference.
     + `trigger: string` name of the trigger to invoke 
     + `event_data: object` data to be passed with the trigger event.  
