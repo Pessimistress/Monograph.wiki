@@ -13,7 +13,7 @@ Develop
 [Create An Extension](Create-An-Extension)  
 [Prototype Data Structure](Prototype-Data-Structure)
 
-Extensions
+Extensions  
 [animation.js](animation-js)  
 [multitouch.js](multitouch-js)  
 [playback.js](playback-js)  
