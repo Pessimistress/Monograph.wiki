@@ -122,8 +122,8 @@ The following DOM attributes are expected:
 
 Expected keys:
 - `artboards: dictionary`     
-    + key: the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards). 
-    + value: object that contains width and height of the artboard.
+    Key is the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Rendering#artboards). 
+    Value is an object that contains width and height of the artboard.
 - `states: array[strings]`  
     [state names](https://github.com/Pessimistress/Monograph/wiki/States) to be used for [rendering](https://github.com/Pessimistress/Monograph/wiki/Rendering).
 - `settings: dictionary`   
@@ -137,23 +137,12 @@ Expected keys:
     + `easing_func: string` easing function.
     + `easing_mode: string` easing mode.
 - `styles: dictionary`   
-    reusable css styles
+    Reusable CSS styles
 - `keyframes: dictionary`   
-    + key: object identifier in the format *parent_id object_id*
-    + value: dictionary of name-keyframe pairs. See [keyframe](#keyframe).
-
-##### Keyframe
-
-A keyframe is the look of an object that target a specific [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards) and set of [states](https://github.com/Pessimistress/Monograph/wiki/States).
-
-The name of a keyframe is a string in the format *artboard_name[:state_name_1][:state_name_2]...*.
-
-The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
-- `_base: string` name of the reusable style to inherit from
-- `_opt: dictionary` (button) options:
-    + `default: bool` this button is the default focus
-    + `pivot: string` this button is a [pivot](https://github.com/Pessimistress/Monograph/wiki/Directional-Navigation#pivot)
-- `_act: dictionary` [trigger](https://github.com/Pessimistress/Monograph/wiki/Triggers)-[action](https://github.com/Pessimistress/Monograph/wiki/Actions) pairs.
-- `_rect: array[left, top, right, bottom]` bounds of this object, measured from the top left corner of its parent. 
-- `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
-
+    Key is an object identifier in the format *parent_id object_id*.
+    Value is a dictionary of name-[keyframe](https://github.com/Pessimistress/Monograph/wiki/Rendering#keyframes) pairs. The name of a keyframe is in the format *artboard_name[:state_name_1][:state_name_2]...*. The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
+    + `_base: string` name of the reusable style to inherit from
+    + `_opt: dictionary` (button) [options](https://github.com/Pessimistress/Monograph/wiki/Directional-Navigation#button-options)
+    + `_act: dictionary` [trigger](https://github.com/Pessimistress/Monograph/wiki/Triggers)-[action](https://github.com/Pessimistress/Monograph/wiki/Actions) pairs.
+    + `_rect: array[left, top, right, bottom]` bounds of this object, measured from the top left corner of its parent. 
+    + `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
