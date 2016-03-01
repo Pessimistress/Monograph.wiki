@@ -13,15 +13,16 @@ Monograph is *not* intended to be used with hand-written web pages. A generated 
 		<div data-name="root">
 		    <div>
 		        <div id="A" class="button" data-name="my-button"></div>
+		        <div id="B"></div>
 		    </div>
-		    <iframe id="B" data-name="my-nested-prototype" data-src="some-other-prototype.html"></iframe>
+		    <iframe id="C" data-name="my-nested-prototype" data-src="some-other-prototype.html"></iframe>
 		</div>
 
 		<!-- prototype data, see JSON section in this wiki page -->
 		<script type="text/javascript">
-                    var proto_data = {
-                        // JSON
-                    }
+		    var proto_data = {
+		        // JSON
+		    }
                 </script>
 
 		<!-- Monograph js library -->
@@ -31,7 +32,7 @@ Monograph is *not* intended to be used with hand-written web pages. A generated 
 		<script type="text/javascript" src="my_extension.js"></script>
 
 		<script type="text/javascript">
-                    proto.init();  // initiate the prototype
+		    proto.init();  // initiate the prototype
 		</script>
 	</body>
 </html>
@@ -50,52 +51,72 @@ The following DOM attributes are expected:
 
 ```
 {
-	"artboards": {
-		"Scenario-A 0": {
-			"width": 1920,
-			"height": 1080
-		},
-		"Scenario-B 0": {
-			"width": 1920,
-			"height": 1080
-		}
-	},
-	"states": [
-		"focus",
-		"disabled"
-	],
-	"settings": {
-		"input_keyboard": true,
-		"input_mouse": true,
-		"transition_duration": 300,
-		"easing_func": "cubic",
-		"easing_mode": "out"
-	},
-	"styles": {
-		"reusableStyle-0": {
-			"font-size": "42px",
-			"color": "rgb(252,6,76)",
-			"font-weight": bold
-		}
-	},
-	"keyframes": {
-		"root A": {
-			"Scenario-A 0": {
-				"_base": "reusableStyle-0",
-                                "_opt": {
-					"default": true
-				},
-				"opacity": 0.5
-			},
-			"Scenario-A 0:focus": {
-				"_act": {
-					"MLB": "goto Scenario-B",
-				},
-				"_base": "reusableStyle-0",
-				"opacity": 1
-			}
-		}
-	}
+    "artboards": {
+        "Scenario-A 0": {
+            "width": 1920,
+            "height": 1080
+        },
+        "Scenario-B 0": {
+            "width": 1920,
+            "height": 1080
+        }
+    },
+    "states": [
+        "focus",
+        "disabled"
+    ],
+    "settings": {
+        "input_keyboard": true,
+        "input_mouse": true,
+        "transition_duration": 300,
+        "easing_func": "cubic",
+        "easing_mode": "out"
+    },
+    "styles": {
+        "textStyle-0": {
+            "font-family": "Segoe UI",
+            "font-size": "42px",
+            "color": "rgb(252,6,76)",
+            "font-weight": 400
+        },
+        "shapeStyle-0": {
+            "background": "#ffc080",
+            "border-style": "solid",
+            "border-color": "#000000",
+            "border-width": "1px" 
+        }
+    },
+    "keyframes": {
+        "root A": {
+            "Scenario-A 0": {
+                "_base": "shapeStyle-0",
+                "_opt": {
+                    "default": true
+                },
+                "_rect": [100, 200, 300, 500],
+                "opacity": 0.5
+            },
+            "Scenario-A 0:focus": {
+                "_act": {
+                    "MLB": "goto Scenario-B",
+                },
+                "_base": "shapeStyle-0",
+                "_rect": [100, 200, 300, 500],
+                "opacity": 1
+            }
+        },
+        "root B": {
+            "Scenario-A 0": {
+                "_rect": [120, 340, 180, 360],
+                "_content": [
+                    {
+                        "_base": "textStyle-0",
+                        "text": "Click me"
+                    }
+                ]
+            }
+        }
+    }
 }
 ```
 
