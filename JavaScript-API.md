@@ -76,7 +76,7 @@ The runtime core creates a global object **proto**.
     ```
 
 - `proto.back()`   
-    go back in the prototype's navigation stack.  
+    go up the prototype's back stack.  
 
 - `proto.tell(target, action, event_data)`  
     ask an object to execute an action.  
