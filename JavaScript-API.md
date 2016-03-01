@@ -1,6 +1,6 @@
 The runtime core creates a global object **proto**. 
 
-## Methods
+### Methods
 
 - `proto.define(action_names, callback)`  
     define a new action. 
@@ -101,14 +101,14 @@ The runtime core creates a global object **proto**.
     + `value`: new value of the option
 
 
-## Constants
+### Constants
 - Relative elements: used for referencing dynamic target in place of a DOM object.
     + `proto.SELF` the current prototype
     + `proto.PARENT` the parent prototype, if nested
     + `proto.FOCUS` the current focus. 
 
 
-## Events
+### Events
 - `fallback`   
     when a trigger does not get handled by definition in the Illustrator file.  
     + `event.trigger` name of the trigger.
@@ -129,7 +129,7 @@ The runtime core creates a global object **proto**.
     + `event.elements` the elements whose states are changed.
 
 
-## Options
+### Options
 - `duration: integer | function(element)` in milliseconds.
 - `delay: integer | function(element)` in milliseconds.
 - `easing: string | function(element)` format *easing_type arguments*. For more details, see [d3.ease](https://github.com/mbostock/d3/wiki/Transitions#d3_ease)
