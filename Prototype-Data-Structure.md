@@ -122,10 +122,10 @@ The following DOM attributes are expected:
 
 Expected keys:
 - `artboards: dictionary`     
-    + key: the name of the artboard, format *scenario_name artboard_id*. 
+    + key: the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards). 
     + value: object that contains width and height of the artboard.
 - `states: array[strings]`  
-    state names used in this prototype.
+    [state names](https://github.com/Pessimistress/Monograph/wiki/States) used in this prototype.
 - `settings: dictionary`   
     default settings for the prototype.
     + `input_controller: bool` listen to controller input.
@@ -144,9 +144,10 @@ Expected keys:
 
 #### Keyframe
 
-Name of a keyframe has the format *artboard_name:state_name1:state_name2*.
+A keyframe is a collection of CSS properties that applies to a specific [artboard](https://github.com/Pessimistress/Monograph/wiki/Artboards) and set of [states](https://github.com/Pessimistress/Monograph/wiki/States).  
+The name of a keyframe is a string in the format *artboard_name:state_name1:state_name2*.
 
-A keyframe is a collection of CSS properties plus some special keys:
+The value of a keyframe is a dictionary of CSS styles, plus some special properties:  
 - `_base: string` name of the reusable style to inherit from
 - `_opt: dictionary` (button) options:
     + `default: bool` this button is the default focus
