@@ -97,8 +97,6 @@ The runtime core creates a global object **proto**.
 
 - `proto.option(key, [value])`   
     set or get rendering options. See [list of options](#options).
-    + `key: string` name of the option.
-    + `value`: new value of the option
 
 
 ### Constants
