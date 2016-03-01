@@ -126,12 +126,12 @@ The runtime core creates a global object **proto**.
     + `event.newScene` the new scenario name.
 - `update`  
     after a pass of rendering is complete.  
-    + `elements` the elements whose states are changed.
+    + `event.elements` the elements whose states are changed.
 
 
 # Options
 - `duration: integer | function(element)` in milliseconds.
 - `delay: integer | function(element)` in milliseconds.
-- `easing: string | function(element)` format *<easing_type arguments>*. For more details, see [d3.ease](https://github.com/mbostock/d3/wiki/Transitions#d3_ease)
+- `easing: string | function(element)` format *easing_type arguments*. For more details, see [d3.ease](https://github.com/mbostock/d3/wiki/Transitions#d3_ease)
 - `autoscale: bool` whether to scale the artboard to fit the window.
 - `states: array` array of state names ranked by priority. Higher priority state will supress lower ones when user definition is ambiguous.
