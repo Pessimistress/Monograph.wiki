@@ -53,9 +53,9 @@ The runtime core creates a global object **proto**.
     set controller focus to the specified object.  
     + `target: DOM object` if target is a button, focus is set to the button; if target is an iFrame, focus is set to the default button inside its scope.
 
-- `proto.goto(scenario_name, [override_focus])`   
-    navigate to the specified scenario.  
-    + `scenario_name: string` name of the scenario.
+- `proto.goto(scene_name, [override_focus])`   
+    navigate to the specified [scene](https://github.com/Pessimistress/Monograph/wiki/Rendering#scenes).  
+    + `scene_name: string` name of the scene.
     + `override_focus: bool` if skipped, the focus is automatically set to the default focus on the new storyboard. If true, you may need to manage your custom focus with `proto.focus`.
 
 - `proto.update([all], [callback])`   
@@ -120,8 +120,8 @@ The runtime core creates a global object **proto**.
     + `event.newFocus` the new DOM object that has focus.
 - `navigate`  
     when the scene is changed.  
-    + `event.oldScene` the previous scenario name. 
-    + `event.newScene` the new scenario name.
+    + `event.oldScene` the previous scene name. 
+    + `event.newScene` the new scene name.
 - `update`  
     after a pass of rendering is complete.  
     + `event.elements` the elements whose states are changed.
