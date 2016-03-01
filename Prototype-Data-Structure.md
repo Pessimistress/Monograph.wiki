@@ -122,10 +122,10 @@ The following DOM attributes are expected:
 
 Expected keys:
 - `artboards: dictionary`     
-    Key is the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Rendering#artboards), in the format *scene_name artboard_id*.   
+    Key is the name of the [artboard](Rendering#artboards), in the format *scene_name artboard_id*.   
     Value is an object that contains width and height of the artboard.
 - `states: array[strings]`  
-    [state names](https://github.com/Pessimistress/Monograph/wiki/States) to be used for [rendering](https://github.com/Pessimistress/Monograph/wiki/Rendering).
+    [state names](States) to be used for [rendering](Rendering).
 - `settings: dictionary`   
     default settings for the prototype.
     + `input_controller: bool` listen to controller input.
@@ -140,9 +140,9 @@ Expected keys:
     Reusable CSS styles
 - `keyframes: dictionary`   
     Key is an object identifier in the format *parent_id object_id*.
-    Value is a dictionary of name-[keyframe](https://github.com/Pessimistress/Monograph/wiki/Rendering#keyframes) pairs. The name of a keyframe is in the format *artboard_name[:state_name_1][:state_name_2]...*. The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
+    Value is a dictionary of name-[keyframe](Rendering#keyframes) pairs. The name of a keyframe is in the format *artboard_name[:state_name_1][:state_name_2]...*. The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
     + `_base: string` name of the reusable style to inherit from
-    + `_opt: dictionary` (button) [options](https://github.com/Pessimistress/Monograph/wiki/Directional-Navigation#button-options)
-    + `_act: dictionary` [trigger](https://github.com/Pessimistress/Monograph/wiki/Triggers)-[action](https://github.com/Pessimistress/Monograph/wiki/Actions) pairs.
+    + `_opt: dictionary` (button) [options](Directional-Navigation#button-options)
+    + `_act: dictionary` [trigger](Triggers)-[action](Actions) pairs.
     + `_rect: array[left, top, right, bottom]` bounds of this object, measured from the top left corner of its parent. 
     + `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
