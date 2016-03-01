@@ -122,7 +122,7 @@ The following DOM attributes are expected:
 
 Expected keys:
 - `artboards: dictionary`     
-    Key is the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Rendering#artboards). 
+    Key is the name of the [artboard](https://github.com/Pessimistress/Monograph/wiki/Rendering#artboards), in the format *scene_name artboard_id*. 
     Value is an object that contains width and height of the artboard.
 - `states: array[strings]`  
     [state names](https://github.com/Pessimistress/Monograph/wiki/States) to be used for [rendering](https://github.com/Pessimistress/Monograph/wiki/Rendering).
