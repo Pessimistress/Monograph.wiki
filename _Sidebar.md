@@ -7,7 +7,7 @@ Features & Behaviors
 [Actions](Actions)  
 [Rendering](Rendering)  
 [Back Stack](Back-Stack)  
-[Directional Navigation](Directional-Navigation)  
+[Focus Navigation](Focus-Navigation)  
 
 Develop  
 [JavaScript API](JavaScript-API)  
