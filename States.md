@@ -19,7 +19,7 @@ The following states are automatically set by the runtime core:
 
 ### Custom States
 
-An object's active states are the same as the class names it has (except [reserved class names](#reserved_state_names)).   
+An object's active states are the same as the class names it has (except [reserved class names](#reserved-state-names)).   
 A child object inherits all the active states of its parents.  
 
 Consider the following DOM tree:
