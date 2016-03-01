@@ -4,7 +4,7 @@ The runtime core creates a global object **proto**.
 
 - `proto.define(action_names, callback)`  
     define a new action. 
-    + `action_names: string | array`. It will override any action that are previously defined with the same name(s).
+    + `action_names: string | array[strings]`. It will override any action that are previously defined with the same name(s).
     + `callback: function(event)`. **this** points to the source DOM object. Arguments for the action are passed as `event.args`.  
     For example, the following will handle user-defined action `play VideoPlayer`:
     ```
@@ -134,4 +134,4 @@ The runtime core creates a global object **proto**.
 - `delay: integer | function(element)` in milliseconds.
 - `easing: string | function(element)` format *easing_type arguments*. For more details, see [d3.ease](https://github.com/mbostock/d3/wiki/Transitions#d3_ease)
 - `autoscale: bool` whether to scale the artboard to fit the window.
-- `states: array` array of state names ranked by priority. Higher priority state will supress lower ones when user definition is ambiguous.
+- `states: array[strings]` state names ranked by priority. Higher priority state will supress lower ones when user definition is ambiguous.
