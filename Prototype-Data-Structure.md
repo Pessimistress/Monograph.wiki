@@ -142,7 +142,7 @@ Expected keys:
     Key is an object identifier in the format *parent_id object_id*.
     Value is a dictionary of name-[keyframe](Rendering#keyframes) pairs. The name of a keyframe is in the format *artboard_name[:state_name_1][:state_name_2]...*. The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
     + `_base: string` name of the reusable style to inherit from
-    + `_opt: dictionary` (button) [options](Directional-Navigation#button-options)
+    + `_opt: dictionary` (button) [options](Focus-Management#button-options)
     + `_act: dictionary` [trigger](Triggers)-[action](Actions) pairs.
     + `_rect: array[left, top, right, bottom]` bounds of this object, measured from the top left corner of its parent. 
     + `_content: array[paragraphs]`: (div) formatted text. Each paragraph can be individually styled, with `text` being the content. 
