@@ -59,7 +59,7 @@ Triggers are handled by [actions](Actions).
 
 The user may define actions to handle triggers with a [keyframe](Prototype-Data-Structure#json). The handlers are in effect as long as the keyframe is applied. 
 
-When a trigger gets fired, the runtime checks for handler on the source object. If a handler is found, the actions are executed, and the search is over; otherwise the trigger bubbles up to the parent object. If no handler is found up to the document root, it continues to bubble up to the parent prototype, starting from the containing iFrame. If no handler is found when the root prototype is reached, the `fallback` [event](JavaScript-API#events) is fired. 
+When a trigger gets fired, Monograph checks for its handler on the source object. If a handler is found, the actions are executed, and the search is over; otherwise the trigger bubbles up to the parent object. If no handler is found up to the document root, it continues to bubble up to the parent prototype, starting from the containing iFrame. If no handler is found when the root prototype is reached, the `fallback` [event](JavaScript-API#events) is fired. 
 
 By default, the following triggers have fallback handlers:
 - `L` move focus left
