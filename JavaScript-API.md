@@ -1,4 +1,4 @@
-The runtime core creates a global object **proto**. 
+Monograph core creates a global object **proto**. 
 
 ### Methods
 
