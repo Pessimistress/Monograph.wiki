@@ -14,7 +14,7 @@ Develop
 [JavaScript API](JavaScript-API)  
 [Prototype Data Structure](Prototype-Data-Structure)
 
-Extensions  
+Sample Extensions  
 [animation.js](animation-js)  
 [multitouch.js](multitouch-js)  
 [playback.js](playback-js)  
