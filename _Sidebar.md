@@ -10,8 +10,8 @@ Features & Behaviors
 [Focus Management](Focus-Management)  
 
 Develop  
+[Anatomy Of An Extension](Anatomy-Of-An-Extension)  
 [JavaScript API](JavaScript-API)  
-[Create An Extension](Create-An-Extension)  
 [Prototype Data Structure](Prototype-Data-Structure)
 
 Extensions  
