@@ -2,7 +2,7 @@ An extension is a *.js* file.
 
 ### Metadata
 
-An extension may declare its purpose via metadata to get GUI support. The metadata is a JSON object, wrapped in a JavaScript comment block:
+An extension may declare its purpose via metadata to get GUI support. The metadata is a JSON object, wrapped in a JavaScript comment block, preceded by `MONOGRAPH EXTENSION`:
 
 ```
 /* MONOGRAPH EXTENSION 
