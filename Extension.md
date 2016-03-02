@@ -7,7 +7,6 @@ An extension may declare its purpose via metadata to get GUI support. The metad
 ```
 /* MONOGRAPH EXTENSION 
     {
-        // meta
     } 
 */
 ```
