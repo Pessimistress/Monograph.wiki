@@ -35,7 +35,7 @@ Example:
 
 ### JavaScript
 
-Extensions can manipulate the document like any regular web app. They can interact with Monograph via the [Monograph API](JavaScript-API).
+Extensions can manipulate the document like any regular web app. They can interact with Monograph via its [API](JavaScript-API).
 
 Extension files are loaded after the DOM tree, [JSON data](Prototype-Data-Structure#json) and the Monograph core, before the prototype is initialized.
 
