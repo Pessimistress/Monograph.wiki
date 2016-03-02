@@ -10,13 +10,13 @@ When directional navigation is requested (in the diagram below, the user navigat
 1. From the current focus, casts a sweeping shadow in the navigating direction, till some button(s) are hit. The first button(s) hit by the shadow are valid candidates (button 1 & 2).
 1. Moves focus to the top or left most candidate (button 1).
 
-![Move focus right](../images/diagrams_generic.png)
+![Move focus right](images/diagrams_generic.png)
 
 ##### Pivots
 
 A pivot button can override some of the rules to capture focus when navigating in the specified direction(s). 
 
-![Move focus right](../images/diagrams_pivots.png)
+![Move focus right](images/diagrams_pivots.png)
 
 ### Tab Navigation
 
