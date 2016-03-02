@@ -3,7 +3,7 @@ States affect how an object is rendered. For details, see [rendering](https://gi
 
 ### Managed States
 
-The following states are automatically set by the runtime core:  
+The following states are automatically set by Monograph core:  
 - `focus` (button or iFrame) this object is the current controller/keyboard focus.
 - `has-focus` this object contains the current controller/keyboard focus.
 - `hover` (button) this object is hovered over by mouse.
