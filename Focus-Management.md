@@ -5,9 +5,10 @@ When the focus object is changed, `focuschange` [event](JavaScript-API#events) g
 
 ### Directional Navigation
 
-When directional navigation is requested (in the diagram below, the user navigates to the right), Monograph: 
-1. Calculates the bounding boxes of all the buttons that are valid (visible and enabled).
-1. From the current focus, casts a sweeping shadow in the navigating direction, till some button(s) are hit. The first button(s) hit by the shadow are valid candidates (button 1 & 2).
+When directional navigation is requested (in the diagram below, the user navigates to the right), Monograph:
+
+1. Calculates the bounding boxes of all the buttons that are valid (visible and enabled).  
+1. From the current focus, casts a sweeping shadow in the navigating direction, till some button(s) are hit. The first button(s) hit by the shadow are valid candidates (button 1 & 2).  
 1. Moves focus to the top or left most candidate (button 1).
 
 ![Move focus right](images/diagrams_generic.png)
