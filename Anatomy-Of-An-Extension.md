@@ -1,5 +1,4 @@
-An extension is a regular JavaScript file.  
-Extensions are included after the runtime and before the prototype is initialized.
+An extension is a *.js* file.  
 
 ### Metadata
 
@@ -33,4 +32,23 @@ Example:
 			"actions": ["delay", "duration", "easing"]
 		}
 	*/
+```
+
+### JavaScript
+
+Extensions can manipulate the document like any regular web app. They can interact with Monograph via the [Monograph API](JavaScript-API).
+
+Extension files are loaded after the DOM tree, [JSON data](Prototype-Data-Structure#json) and the Monograph core, before the prototype is initialized.
+
+The extension can immediately:  
+- Add custom UI
+- Define actions with `proto.define`
+- Add event listeners with `proto.on`
+- Set options with `proto.option`
+
+Other operations must wait for the prototype to initialize:
+```
+    proto.on("ready.my_extension", function(evt) {
+        // code
+    }
 ```
