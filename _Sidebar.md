@@ -1,5 +1,5 @@
 [Home](Home)  
-[Browser Compatibility](Browser-Compatibility)
+[Compatibility](Compatibility)
 
 Features & Behaviors  
 [States](States)  
