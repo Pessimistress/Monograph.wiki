@@ -1,3 +1,5 @@
+Speech synthesis.
+
 Adds the following actions:
 
 - `say text [option value]`    
