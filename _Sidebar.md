@@ -18,5 +18,5 @@ Sample Extensions
 [animation.js](animation.js)  
 [playback.js](playback.js)  
 [speech.js](speech.js)  
-[usercolor.js](usercolor.js)  
+[colorpicker.js](colorpicker.js)  
 
