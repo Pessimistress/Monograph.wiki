@@ -1,10 +1,10 @@
-Fine-grain control of animations.
+Fine grain control of transition animation on individual objects and states.
 
-Adds the trigger:
+### Triggers
 - `animate`  
     Invoked on during rendering, just before transition animation begins.  
 
-To be used with the following actions:
+### Actions
 - `delay time`  
     Delay before the transition, in milliseconds.
 - `duration time`  
