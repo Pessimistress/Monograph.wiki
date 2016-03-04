@@ -1,6 +1,6 @@
 Speech synthesis.
 
-Adds the following actions:
+### Actions
 
 - `say text [option value]`    
     Speak text with system speech synthesis. Not available in Edge.   
