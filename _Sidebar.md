@@ -16,7 +16,6 @@ Develop
 
 Sample Extensions  
 [animation.js](animation-js)  
-[multitouch.js](multitouch-js)  
 [playback.js](playback-js)  
 [speech.js](speech-js)  
 [user-color.js](user-color-js)  
