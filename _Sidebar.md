@@ -15,8 +15,8 @@ Develop
 [Prototype Data Structure](Prototype-Data-Structure)
 
 Sample Extensions  
-[animation.js](animation-js)  
-[playback.js](playback-js)  
-[speech.js](speech-js)  
-[user-color.js](user-color-js)  
+[animation.js](animation.js)  
+[playback.js](playback.js)  
+[speech.js](speech.js)  
+[user-color.js](user-color.js)  
 
