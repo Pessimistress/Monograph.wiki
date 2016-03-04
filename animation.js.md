@@ -1,5 +1,6 @@
 Adds the trigger:
 - `animate`  
+    Invoked on during rendering, just before transition animation begins.  
 
 To be used with the following actions:
 - `delay time`  
