@@ -1,3 +1,5 @@
+Add audio and video playback to prototype.
+
 Adds the following actions:  
 - `url URL [option]`  
     Load external video/audio content.  
