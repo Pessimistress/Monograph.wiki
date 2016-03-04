@@ -1,3 +1,5 @@
+Fine-grain control of animations.
+
 Adds the trigger:
 - `animate`  
     Invoked on during rendering, just before transition animation begins.  
