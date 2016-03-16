@@ -51,16 +51,18 @@ The following DOM attributes are expected:
 
 ```
 {
-    "artboards": {
-        "Scenario-A 0": {
+    "artboards": [
+        {
+            "scene": "A",
             "width": 1920,
             "height": 1080
         },
-        "Scenario-B 0": {
+        {
+            "scene": "B",
             "width": 1920,
             "height": 1080
         }
-    },
+    ],
     "states": [
         "focus",
         "disabled"
@@ -88,7 +90,7 @@ The following DOM attributes are expected:
     },
     "keyframes": {
         "root A": {
-            "Scenario-A 0": {
+            "0": {
                 "_base": "shapeStyle-0",
                 "_opt": {
                     "default": true
@@ -96,7 +98,7 @@ The following DOM attributes are expected:
                 "_rect": [100, 200, 300, 500],
                 "opacity": 0.5
             },
-            "Scenario-A 0:focus": {
+            "1:focus": {
                 "_act": {
                     "MLB": "goto Scenario-B",
                 },
@@ -106,7 +108,7 @@ The following DOM attributes are expected:
             }
         },
         "root B": {
-            "Scenario-A 0": {
+            "0": {
                 "_rect": [120, 340, 180, 360],
                 "_content": [
                     {
@@ -121,9 +123,11 @@ The following DOM attributes are expected:
 ```
 
 Expected keys:
-- `artboards: dictionary`     
-    Key is the name of the [artboard](Rendering#artboards), in the format *scene_name artboard_id*.   
-    Value is an object that contains width and height of the artboard.
+- `artboards: array[artboard]`        
+    an artboard object contains the following properties:
+    + `scene: string` name of the scene
+    + `width: integer` in pixels
+    + `height: integer` in pixels
 - `states: array[strings]`  
     [state names](States) to be used for [rendering](Rendering).
 - `settings: dictionary`   
@@ -140,7 +144,8 @@ Expected keys:
     Reusable CSS styles
 - `keyframes: dictionary`   
     Key is an object identifier in the format *parent_id object_id*.
-    Value is a dictionary of name-[keyframe](Rendering#keyframes) pairs. The name of a keyframe is in the format *artboard_name[:state_name_1][:state_name_2]...*. The value of a keyframe is a dictionary of CSS properties, plus some special keys:  
+    Value is a dictionary of name-keyframe pairs. The name of a keyframe is in the format *artboard_index[:state_name_1][:state_name_2]...*.   
+    A keyframe is a dictionary of CSS properties, plus any of the following:  
     + `_base: string` name of the reusable style to inherit from
     + `_opt: dictionary` (button) [options](Focus-Management#button-options)
     + `_act: dictionary` [trigger](Triggers)-[action](Actions) pairs.
