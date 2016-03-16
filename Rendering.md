@@ -25,10 +25,10 @@ During a rendering cycle, once the artboard is determined, for each object, the 
 
 Say the object *my-button* has the following keyframes:
 
-1. `Scenario-A 0` black background, gray text
-2. `Scenario-A 0:focus` blue background, white text
-3. `Scenario-A 0:press` dark blue background, white text
-4. `Scenario-A 0:disabled` no background, 50% opacity  
+1. `0` black background, gray text
+2. `0:focus` blue background, white text
+3. `0:press` dark blue background, white text
+4. `0:disabled` no background, 50% opacity  
 
 When the button does not have focus, keyframe 1 is applied.  
 When it gets focus, keyframe 2 is applied.  
