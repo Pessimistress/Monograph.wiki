@@ -24,6 +24,12 @@ Source object is the button being acted on.
 
 ##### Keyboard
 Source object is the current focus.  
+- `PGUP` page up
+- `PGDN` page down
+- `HOME` home
+- `END` end
+- `TAB` tab
+- `STAB` shift-tab
 - `BACK` backspace
 - `ENTER` enter
 - `ESC` escape
