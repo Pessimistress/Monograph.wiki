@@ -12,7 +12,7 @@ Features & Behaviors
 Develop  
 [Extension](Extension)  
 [JavaScript API](JavaScript-API)  
-[Inputs](Inputs)
+[Inputs](Inputs)  
 [Prototype Data Structure](Prototype-Data-Structure)
 
 Sample Extensions  
